@@ -8,11 +8,11 @@ public class ClientController {
 	
 	@GetMapping("/")
 	public String home() {
-		return "CI/CD and Cloud Devops";
-	}
-	@GetMapping("/demo")
-	public String demo() {
 		return "Jenkins Demo";
+	}
+	@GetMapping("/test")
+	public String demo() {
+		return "Deploy Spring Boot using Jenkins ";
 	}
 
 }
